@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://carbonsync.tech"><img src=".github/assets/banner.png" alt="CSV Userfows, by Carbon Sync" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 # CSV Userflow Viewer
 
 A modern web application for displaying and viewing PDF userflows for Carbon Sync Ventures (CSV) projects. This tool helps UI/UX designers share their userflow designs with backend developers for easy review and implementation.
@@ -97,3 +103,20 @@ CSV Userflow Viewer is an interactive web application that organizes and display
 ## 📜 License
 
 © 2025 Zehu Zhang. All rights reserved.
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://carbonsync.tech"><img src=".github/assets/footer.png" alt="Carbon Sync" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://carbonsync.tech">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/carbonsynctech">GitHub</a>
+</p>
+
+<p align="center">
+  <sub>Built by <a href="https://carbonsync.tech">Carbon Sync</a>.</sub>
+</p>
+<!-- ez-footer:end -->
